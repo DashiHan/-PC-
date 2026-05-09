@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+# Build artifacts
+build/
+dist/
+*.spec
+*.exe
+
+# Node dependencies used by smoke-test tooling
+node_modules/
+
+# Local config and secrets
+.env
+.env.*
+config.json
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Audio samples and local test files
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+
+# Logs
+*.log
+logs/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

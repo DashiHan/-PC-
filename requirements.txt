@@ -1,0 +1,5 @@
+numpy
+sounddevice
+websockets
+pynput
+pyinstaller
