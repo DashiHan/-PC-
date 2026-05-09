@@ -240,28 +240,6 @@ These files are kept in the repo because they were useful during development and
 
 They are optional for normal use.
 
----
-
-## Security Reminder
-
-Do not commit real API keys to GitHub.
-
-Before publishing:
-
-- remove any keys from local config
-- make sure screenshots do not expose secrets
-- avoid hardcoding tokens in source files
-
----
-
-## Next Good Improvements
-
-- tray icon + always-on background mode
-- richer floating overlay
-- selectable rewrite styles for `F7`
-- text selection rewrite workflow
-- better packaging polish and app icon
-- configurable punctuation / formatting behavior
 
 ---
 
