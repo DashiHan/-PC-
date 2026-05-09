@@ -2,6 +2,8 @@
 
 A Windows voice input tool built around Volcengine streaming ASR.
 
+Inspired by the feeling of using Doubao's mobile voice input and then not wanting to type on a keyboard anymore.
+
 It supports:
 
 - `F8` hold-to-talk direct dictation
@@ -265,4 +267,4 @@ Before publishing:
 
 ## License
 
-Add your preferred license before publishing.
+MIT License.
